@@ -1,3 +1,46 @@
+![Ovia Inc — the Cachebro logo, from the upstream repository](logo.svg)
+
+# Ovia Inc — Cachebro fork
+
+**Fork note.** This repository is a fork of [glommer/cachebro](https://github.com/glommer/cachebro), held in the Ovia Inc collection as agent tooling reference. Upstream credit stays with Glauber Costa (glommer) and the Cachebro contributors. Licence: MIT, preserved from upstream.
+
+OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: systems that answer, learn, create, immerse, secure and last, all of it managed end to end.
+
+## What this is
+
+Cachebro is a file cache with diff tracking for AI coding agents, a drop-in MCP server powered by Turso. Agents spend most of a token budget re-reading files already seen. Cachebro caches a file on first read; a later read returns a one-line unchanged note, or a compact diff of what changed, or a note that the requested lines are unchanged. The upstream benchmark on a 268-file TypeScript codebase measured 26 percent fewer tokens on the same task with the cache enabled, and the savings compound across sequential tasks.
+
+## Story
+
+Token budget is a real operating cost in managed agent work, and repeated full file reads are one of the largest avoidable parts of it. Cachebro attacks that cost at the read layer, with a design small enough to audit in one sitting. The fork entered the collection on Dec 18, 2026 as part of a five-repo set from glommer, ordered as reference for the tooling our agent operations run on.
+
+## What we hold it for
+
+We hold Cachebro as reference for read caching in agent tooling: content hashing, diff-only returns and line-range awareness are the behaviours worth studying before any caching layer is adopted or built into the systems we run for clients.
+
+## Version française — section Ovia
+
+**Note de fork.** Ce dépôt est un fork de [glommer/cachebro](https://github.com/glommer/cachebro), conservé dans la collection Ovia Inc comme référence doutillage pour agents. Le crédit en amont revient à Glauber Costa (glommer) et aux contributeurs de Cachebro. Licence : MIT, préservée depuis le dépôt en amont.
+
+OVIA est un studio et un laboratoire qui conçoit, construit et exploite des technologies pour tous, dans tous les domaines : des systèmes qui répondent, apprennent, créent, immergent, sécurisent et durent, le tout géré de bout en bout.
+
+**Ce que c'est.** Cachebro est un cache de fichiers avec suivi des différences pour les agents de codage IA, un serveur MCP remplaçable à chaud, propulsé par Turso. Un fichier est mis en cache à la première lecture ; une lecture ultérieure renvoie une note d'inchangé en une ligne, ou un diff compact de ce qui a changé. Le banc dessai en amont, sur un code TypeScript de 268 fichiers, a mesuré 26 pour cent de jetons en moins sur la même tâche avec le cache actif.
+
+**Ce pour quoi nous le conservons.** Nous conservons Cachebro comme référence pour la mise en cache des lectures dans l'outillage des agents : hachage de contenu, retours en diff seulement et conscience des plages de lignes sont les comportements à étudier avant d'adopter ou de construire une couche de cache dans les systèmes exploités pour les clients.
+
+## Versión en español — sección Ovia
+
+**Nota de fork.** Este repositorio es un fork de [glommer/cachebro](https://github.com/glommer/cachebro), conservado en la colección de Ovia Inc como referencia de herramientas para agentes. El crédito original corresponde a Glauber Costa (glommer) y a los colaboradores de Cachebro. Licencia: MIT, preservada desde el repositorio original.
+
+OVIA es un estudio y un laboratorio que diseña, construye y opera tecnología para cualquier persona, en cualquier dominio: sistemas que responden, aprenden, crean, sumergen, protegen y duran, todo gestionado de principio a fin.
+
+**Qué es.** Cachebro es una caché de archivos con seguimiento de diferencias para agentes de codificación con IA, un servidor MCP de reemplazo directo respaldado por Turso. Un archivo se guarda en caché en la primera lectura; una lectura posterior devuelve una nota de sin cambios en una línea, o un diff compacto de lo que cambió. La prueba original, sobre un código TypeScript de 268 archivos, midió un 26 por ciento menos de tokens en la misma tarea con la caché activa.
+
+**Para qué lo conservamos.** Conservamos Cachebro como referencia para la caché de lecturas en las herramientas de agentes: el hash de contenido, las respuestas solo con diff y la atención a rangos de líneas son los comportamientos que vale la pena estudiar antes de adoptar o construir una capa de caché en los sistemas operados para clientes.
+
+---
+
+The upstream README follows, unchanged.
 <p align="center">
   <img src="logo.svg" alt="cachebro" width="200" />
 </p>
